@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amir Mohamed Sakr — Flutter Developer, Machine Learning</title>
+<meta name="description" content="Flutter developer and machine learning engineer in Kafr El-Sheikh, Egypt. Selected work: ACADION, the GPA Prediction App, MONGY and CityGuard AI.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123a5e'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial' font-size='28' font-weight='600' fill='%23ffffff' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero wrap">
+  <h1>Amir Mohamed Sakr</h1>
+  <p class="role">Flutter Developer &middot; Founder</p>
+  <p class="lead">I build mobile apps end to end: the Flutter app, the API behind it, and the machine-learning models it calls. I co-own MONGY, a fruit shop that runs on the app I built.</p>
+  <div class="actions">
+    <a class="btn btn--solid" href="mailto:sakramir47@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/amir-sakr-b78643335" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap work" id="work">
+  <div class="section-head">
+    <h2>Selected work</h2>
+    <p>Four projects. Every screen is from the work itself.</p>
+  </div>
+
+  <!-- 01 ACADION -->
+  <article class="project">
+    <div class="project__text">
+      <p class="project__tag"><span class="project__num">01</span>Mobile app &middot; Machine learning &middot; 2026</p>
+      <h3>ACADION</h3>
+      <p class="project__sub">Student dropout risk prediction</p>
+      <p class="project__body">An advisor types a student's semester data and gets a risk score, the factors that moved it, and a report with advice written for each factor. Students are saved to a roster, so the dashboard and the at-risk list build themselves.</p>
+      <ul class="bullets">
+        <li>Trained on the UCI dropout dataset: 4,424 students, 36 features, 47 after feature engineering.</li>
+        <li>Seven classifiers compared under 5-fold cross-validation; the binary dropout-versus-graduate model reaches 94% test accuracy.</li>
+        <li>FastAPI serves the notebook-trained model, and both front ends call the same API: an HTML/CSS/JS build and a Next.js 15 build.</li>
+      </ul>
+      <ul class="chips">
+        <li>Python</li><li>scikit-learn</li><li>FastAPI</li><li>Next.js 15</li><li>JavaScript</li>
+      </ul>
+    </div>
+    <div class="project__media">
+      <figure class="frame frame--browser">
+        <div class="frame__bar"><span></span><span></span><span></span></div>
+        <img src="images/acadion-dashboard.jpg" alt="ACADION dashboard: 12 students in the roster, average dropout risk 49%, a risk distribution ring chart and the latest predictions table." loading="lazy">
+      </figure>
+      <div class="phones">
+        <figure class="frame frame--phone">
+          <img src="images/acadion-factors.jpg" alt="ACADION risk factor analysis on a phone: what the model weighs and what the training data shows for each factor." loading="lazy">
+        </figure>
+        <figure class="frame frame--phone">
+          <img src="images/acadion-result.jpg" alt="ACADION result on a phone: high risk, 95.3% dropout probability, with the factors behind the score." loading="lazy">
+        </figure>
+        <figure class="frame frame--phone">
+          <div class="doc-crop">
+            <img src="images/acadion-report.jpg" alt="ACADION student dropout risk report on a phone: predicted outcome, the risk factors with their influence, and the recommendations for each factor. The page continues below the frame." loading="lazy">
+            <span class="doc-crop__fade"></span>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 02 GPA Prediction App -->
+  <article class="project project--flip">
+    <div class="project__text">
+      <p class="project__tag"><span class="project__num">02</span>Data product &middot; 2026</p>
+      <h3>GPA Prediction App</h3>
+      <p class="project__sub">GPA risk prediction from psychological and social factors</p>
+      <p class="project__body">Answers the question an advisor actually asks: is this student at risk? It reads a short profile of academic, social and psychological data, and when it is not confident enough it says so instead of printing a number.</p>
+      <ul class="bullets">
+        <li>1,000-student dataset, evaluated on student profiles held out as whole groups, so the same profile never sits on both sides of the split.</li>
+        <li>82.3% accuracy and 0.907 AUC on unseen profiles. At a 0.70 confidence gate it answers 70% of students at 90.9% accuracy and sends the rest to human review.</li>
+        <li>FastAPI backend with a student profile, prediction form, result page and a supervisor dashboard that reports the honest accuracy.</li>
+      </ul>
+      <ul class="chips">
+        <li>Python</li><li>scikit-learn</li><li>FastAPI</li><li>HTML/CSS/JS</li>
+      </ul>
+    </div>
+    <div class="project__media">
+      <figure class="frame frame--browser">
+        <div class="frame__bar"><span></span><span></span><span></span></div>
+        <img src="images/gpa-app-results.jpg" alt="GPA Prediction App result page: 98.0% probability the final GPA ends below 2.50, high risk, and the accuracy behind the answer." loading="lazy">
+      </figure>
+      <div class="frames-two">
+        <figure class="frame frame--browser">
+          <div class="frame__bar"><span></span><span></span><span></span></div>
+          <img src="images/gpa-app-data.jpg" alt="GPA Prediction App student data form with social, behavioural and psychological factors." loading="lazy">
+        </figure>
+        <figure class="frame frame--browser">
+          <div class="frame__bar"><span></span><span></span><span></span></div>
+          <img src="images/gpa-app-dashboard.jpg" alt="GPA Prediction App supervisor dashboard: dataset size, the share of students below 2.50, accuracy and coverage, and a chart of how the dataset is answered." loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 03 MONGY -->
+  <article class="project">
+    <div class="project__text">
+      <p class="project__tag"><span class="project__num">03</span>Own product &middot; with a co-founder</p>
+      <h3>MONGY</h3>
+      <p class="project__sub">Online fruit shop: Flutter app, storefront and admin dashboard</p>
+      <p class="project__body">A tropical fruit shop I co-own. Customers browse and order in a Flutter app or on the Arabic storefront. The order arrives as a prefilled WhatsApp message with the cart total, which is how the shop already takes payment, and stock, prices and photos are managed from an admin dashboard.</p>
+      <ul class="bullets">
+        <li>Flutter app: sections, product pages with the shop's own photos, cart and checkout.</li>
+        <li>Web storefront with the same catalogue, cart and WhatsApp checkout.</li>
+        <li>Admin dashboard for products, stock, prices, order status and reports.</li>
+      </ul>
+      <ul class="chips">
+        <li>Flutter</li><li>Dart</li><li>Python</li><li>SQLite</li><li>HTML/CSS/JS</li>
+      </ul>
+    </div>
+    <div class="project__media">
+      <figure class="frame frame--browser">
+        <div class="frame__bar"><span></span><span></span><span></span></div>
+        <img src="images/mongy-storefront.jpg" alt="MONGY storefront home page in Arabic: hero banner, delivery promise, categories and prices in Egyptian pounds." loading="lazy">
+      </figure>
+      <div class="phones">
+        <figure class="frame frame--phone">
+          <img src="images/mongy-app-berries.jpg" alt="MONGY Flutter app, berries section with product cards and prices." loading="lazy">
+        </figure>
+        <figure class="frame frame--phone">
+          <img src="images/mongy-app-product.jpg" alt="MONGY Flutter app, product page for raspberries with description, weight and price." loading="lazy">
+        </figure>
+        <figure class="frame frame--phone">
+          <img src="images/mongy-app-cart.jpg" alt="MONGY Flutter app, cart with quantities, subtotal, delivery and total." loading="lazy">
+        </figure>
+      </div>
+      <figure class="frame frame--browser">
+        <div class="frame__bar"><span></span><span></span><span></span></div>
+        <img src="images/mongy-admin.jpg" alt="MONGY admin dashboard: order and revenue figures, a chart of orders, and the latest orders with their status." loading="lazy">
+      </figure>
+    </div>
+  </article>
+
+  <!-- 04 CityGuard -->
+  <article class="project project--flip project--center">
+    <div class="project__text">
+      <p class="project__tag"><span class="project__num">04</span>Team project &middot; 2026</p>
+      <h3>CityGuard AI</h3>
+      <p class="project__sub">City issue reporting from a phone photo</p>
+      <p class="project__body">A resident photographs a pothole or a pile of garbage. The plan is for the system to detect the issue, score how urgent it is, and pin it on a map for the municipality. Water-leak detection is planned for a later version; it needs segmentation, not detection.</p>
+      <ul class="bullets">
+        <li>Planned: YOLOv8 detection on a merged pothole dataset and TACO-derived garbage images, plus the team's own photos of Egyptian streets.</li>
+        <li>Planned: a priority score per report, a Leaflet map and a municipal dashboard.</li>
+        <li>Planned: a FastAPI service with WhatsApp intake, and human review of low-confidence detections.</li>
+      </ul>
+      <ul class="chips">
+        <li>YOLOv8</li><li>PyTorch</li><li>FastAPI</li><li>Leaflet</li>
+      </ul>
+    </div>
+    <div class="project__media">
+      <div class="plan">
+        <p class="plan__label">Planned pipeline</p>
+        <div class="plan__steps">
+          <div class="plan__step"><span class="plan__num">1</span>Photo sent from a phone, through WhatsApp or the web form</div>
+          <div class="plan__step"><span class="plan__num">2</span>YOLOv8 detects the issue type and a confidence score</div>
+          <div class="plan__step"><span class="plan__num">3</span>Priority score from issue type, confidence and location</div>
+          <div class="plan__step"><span class="plan__num">4</span>Pinned on a Leaflet map, queued on the municipality dashboard</div>
+        </div>
+        <p class="status"><span class="status__dot"></span>Implementation plan and datasets scoped. No public build yet.</p>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<section class="wrap skills">
+  <h2>Tools I work in</h2>
+  <div class="skill-list">
+    <span>Flutter</span><span>Dart</span><span>Python</span><span>scikit-learn</span><span>PyTorch</span><span>FastAPI</span><span>Next.js 15</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>SQL</span><span>Git</span><span>UI/UX design</span>
+  </div>
+</section>
+
+</main>
+
+<section class="contact">
+  <div class="wrap">
+    <h2>Available for contract work.</h2>
+    <p>Kafr El-Sheikh, Egypt.</p>
+    <div class="contact__links">
+      <a href="mailto:sakramir47@gmail.com">sakramir47@gmail.com</a>
+      <a href="https://www.linkedin.com/in/amir-sakr-b78643335" target="_blank" rel="noopener">linkedin.com/in/amir-sakr-b78643335</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer__inner">
+    <span>&copy; 2026 Amir Mohamed Sakr</span>
+    <span>B.Sc. Computer Science, Kafr El-Sheikh University, expected 2027</span>
+  </div>
+</footer>
+
+</body>
+</html>
