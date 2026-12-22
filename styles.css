@@ -362,6 +362,27 @@ h1 {
 
 .frame--doc img { border-radius: 13px; border: 1px solid #eef1f4; }
 
+.concept-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 2px;
+  font-size: 11.5px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.concept-note::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #9fb0be;
+  flex: none;
+}
+
 .footer__inner {
   display: flex;
   flex-wrap: wrap;
